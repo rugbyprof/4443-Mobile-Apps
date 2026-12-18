@@ -18,113 +18,34 @@
 </p>
 
 
-<!-- ## General Topics List
+## Course Schedule
 
-All mobile apps would require a list of topics that are common
+The course works through the 21 modules in [`flet_start_claude/`](flet_start_claude/) (Modules 00–20), building mobile apps in Python with Flet. The last four weeks are a capstone project: your own app, designed, tested, and installed on a phone.
 
-### Week 1. **Introduction to Mobile App Development**
-   - Overview of Mobile App Ecosystems (iOS, Android, Cross-Platform)
-   - Understanding Mobile User Interface and User Experience
-   - Mobile App Development: Native vs Cross-Platform vs Hybrid
+**Full week-by-week schedule, with in-class examples and every due date: [SCHEDULE.md](SCHEDULE.md)**
 
-### Week 2. **Fundamentals of Mobile Programming**
-   - Basic Programming Concepts (variables, control structures, functions, etc.)
-   - Object-Oriented Programming Principles
-   - Understanding APIs and Web Services
-   - Introduction to Mobile App Design Patterns (MVC, MVVM, etc.)
+| Weeks | Dates | Modules | Topics |
+| :---: | :--- | :--- | :--- |
+| 1–2 | Jan 19 – Jan 28 | M00 – M03 | Installation, application anatomy, controls and widgets, layouts |
+| 3–4 | Feb 2 – Feb 11 | M04 – M06 | Events, application state, forms and validation |
+| 5–7 | Feb 16 – Mar 4 | M07 – M11 | Styling and themes, responsive design, navigation and routing, lists, dialogs |
+| 8 | **Tue Mar 9** | — | **Midterm exam (M00 – M11)** |
+| 8–11 | Mar 11 – Apr 8 | M12 – M15 | Networking and REST APIs, async programming, SQLite, application architecture |
+| — | Mar 15 – 19 | — | *Spring Break* |
+| 11 | Apr 8 | M16, M17 | Tour of device capabilities and real-time communication (capstone extensions) |
+| 12–13 | Apr 13 – Apr 22 | M18, M19 | Testing and debugging, building and deployment |
+| 11–15 | Apr 8 – May 6 | M20 | **Capstone project**; demos Tue May 4 and Thu May 6 |
 
-### Week 3. **User Interface Design and Development**
-   - Principles of Mobile UI/UX Design
-   - Designing for Different Screen Sizes and Resolutions
-   - Touch Interfaces and Gestures
-   - Accessibility and Internationalization
+### Key dates
 
-### Week 4. **Mobile App Architecture**
-   - Understanding Client-Server Architecture in Mobile Apps
-   - Data Storage and Persistence (Local storage, Databases)
-   - State Management in Mobile Apps
-
-### 5. **Networking and Integration**
-   - RESTful APIs and JSON
-   - Handling Network Requests and Responses
-   - Integrating Third-party Services (Social Media, Payment Gateways, etc.)
-
-### 6. **Data and State Management**
-   - Introduction to Local and Remote Databases
-   - Managing App State and User Sessions
-   - Data Synchronization and Offline Access
-
-### 7. **Security in Mobile Apps**
-   - Basic Security Best Practices
-   - Secure Data Transmission
-   - Authentication and Authorization
-
-### 8. **Testing and Debugging**
-   - Unit Testing and UI Testing
-   - Debugging Techniques
-   - Performance Optimization
-
-### 9. **Deployment and Distribution**
-   - Understanding App Stores (Apple App Store, Google Play Store)
-   - App Submission Process and Guidelines
-   - App Versioning and Updates
-
-### 10. **Emerging Trends and Technologies**
-   - Overview of AR/VR in Mobile Apps
-   - Understanding Machine Learning and AI in Mobile
-   - IoT and Mobile Apps
-
-### 11. **Project Work**
-   - Ideation and Conceptualization of a Mobile App
-   - Design, Development, and Testing of a Prototype
-   - Presentation and Peer Review
-
-### 12. **Industry Insights and Best Practices**
-   - Case Studies of Successful Mobile Apps
-   - Guest Lectures from Industry Professionals
-   - Overview of Current Market Trends and Future Outlook -->
-
-## Course Topics List
-
-### Week 1-3: Foundations and Basic App Development
-- **Week 1**: Introduction to Mobile App Ecosystems; Basic Programming Concepts.
-- **Week 2**: Principles of Mobile UI/UX; Simple UI Design and Navigation.
-- **Week 3**: Basic App Functionality; Simple Data Display (e.g., Text, Images).
-
-### Week 4-6: Intermediate Development and First Project
-- **Week 4**: API Interaction; Displaying Data from APIs.
-- **Week 5**: Introduction to Location-Based Services and Maps.
-- **Week 6**: Accessing and Using the Camera.
-
-   _Project 1: A Basic App incorporating API, Location, and Camera (e.g., a Local Event Finder App)_
-
-### Week 7-9: Advanced Features and Data Handling
-- **Week 7**: Advanced UI Components; Custom Views and Animations.
-- **Week 8**: Data Storage and Persistence; Local Databases.
-- **Week 9**: State Management; Handling App Lifecycle.
-
-### Week 10-12: Networking, Integration, and Second Project
-- **Week 10**: Advanced Networking; Handling Complex API Interactions.
-- **Week 11**: Third-Party Service Integration (e.g., Payment Gateways).
-- **Week 12**: Offline Access; Robust Networking Practices.
-
-   _Project 2: An Advanced App with Rich Features (e.g., A Social Media App with Post and Photo Sharing)_
-
-### Week 13-15: Deployment and Final Project
-- **Week 13**: Basic Security Best Practices; Introduction to Testing.
-- **Week 14**: App Optimization; Preparing for Deployment.
-- **Week 15**: Course Recap; Final Project Presentations and Peer Review.
-
-   _Project 3 (Optional): Student-Defined Project using all learned concepts_
-
-### Key Integrations:
-- **Location-Based Services and Maps**: These are introduced in Week 5. Students learn to integrate GPS and maps into their apps, enhancing user experience by providing contextual content based on their location.
-- **Camera Functionality**: Covered in Week 6, where students learn to access and use the device's camera, a crucial skill for modern app development. This includes capturing, storing, and displaying images within the app.
-
-### Additional Considerations:
-- **Project-Based Learning**: Each major project builds upon the skills learned, with increasing complexity. The first project focuses on basic features, the second introduces advanced functionality, and the optional third project encourages students to explore creative ideas.
-- **Light Coverage on Security and Testing**: While these are critical in app development, they are covered lightly given the time constraints. However, instill best practices throughout the course.
-- **Practical and Interactive**: The course is designed to be hands-on, with a strong emphasis on practical skills and real-world application.
+- **Module exercises** are due at **11:00 p.m. the night before class, one week after the module's last class** (always a Monday or Wednesday). Exact dates are in [SCHEDULE.md](SCHEDULE.md) and at the top of each module's README.
+- **Start the Module 19 download (about 13 GB) by Tue Mar 30.** You need it for the capstone.
+- **Capstone milestones** (11:00 p.m.):
+  - Fri Apr 16: proposal and design
+  - Fri Apr 23: walking skeleton installed on a phone or emulator
+  - Fri Apr 30: the core, with 15+ tests passing
+  - Mon May 3: final submission
+- **Capstone demos:** Tue May 4 and Thu May 6, in class.
 
 
 ## Grading
