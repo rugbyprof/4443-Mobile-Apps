@@ -1,0 +1,47 @@
+{
+  "id": "git",
+  "name": "Git",
+  "description": "Everyday version control",
+  "cards": [
+    {
+      "front": "Command to see which files have changed?",
+      "back": "git status"
+    },
+    {
+      "front": "What does `git add` do?",
+      "back": "Puts changes in the staging area, ready for the next commit"
+    },
+    {
+      "front": "Command to record the staged changes?",
+      "back": "git commit -m \"message\""
+    },
+    {
+      "front": "Command to make a new branch and switch to it?",
+      "back": "git switch -c name (or git checkout -b name)"
+    },
+    {
+      "front": "What does `git pull` do?",
+      "back": "Fetches the remote's changes and merges them into your branch"
+    },
+    {
+      "front": "What file lists what Git should NOT track?",
+      "back": ".gitignore"
+    },
+    {
+      "front": "Should a signing key or a password ever be committed?",
+      "back": "No: anyone with the repository would have it, forever (it stays in the history)"
+    },
+    {
+      "front": "Command to see the history of commits?",
+      "back": "git log (git log --oneline for a short version)"
+    },
+    {
+      "front": "What is a merge conflict?",
+      "back": "Two branches changed the same lines; Git asks you to choose the result"
+    },
+    {
+      "front": "What does `git diff` show?",
+      "back": "The changes that aren't staged yet (--staged: those that are)"
+    }
+  ]
+}

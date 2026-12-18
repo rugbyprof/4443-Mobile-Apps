@@ -1,0 +1,19 @@
+# pyproject.toml - everything `flet build` needs to know about the app.
+# Example 01: the smallest project that builds for every platform.
+
+[project]
+name = "where-am-i"                       # the project name: lowercase, words joined by -
+version = "1.0.0"                         # what users see: major.minor.patch
+description = "Shows where a Flet app is running, and where its files go."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.4",                        # the same Flet as the course; pin it
+]
+
+[tool.flet]
+org = "edu.example"                       # reverse domain: bundle id = edu.example.where_am_i
+product = "Where am I"                    # the name under the icon
+build_number = 1                          # a whole number; +1 for every build you hand out
+
+[tool.flet.app]
+path = "src"                              # main.py and assets/ are in src/; only src/ goes into the app

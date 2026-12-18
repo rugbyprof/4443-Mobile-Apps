@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 510" role="img" aria-labelledby="title desc">
+<title id="title">Tutorial series progress</title>
+<desc id="desc">4 of 21 lessons completed. Events and Callbacks.</desc>
+<rect x="1" y="1" width="998" height="508" rx="16" fill="#64748b" stroke="#8390a3"/>
+<g font-family="system-ui, sans-serif" fill="#131313">
+<text x="24" y="36" font-size="26" font-weight="700">Tutorial series progress</text>
+<text x="976" y="36" text-anchor="end" font-size="20" font-weight="600">4/21 · 19.0%</text>
+<rect x="24" y="51" width="952" height="12" rx="6" fill="#758398"/>
+<rect id="progress-bar" x="24" y="51" width="181.333" height="12" rx="6" fill="#15803d"/>
+<circle cx="38" cy="88" r="10" fill="#15803d"/>
+<path d="M33 88 l4 4 7 -8" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="94" font-size="17" fill="#131313">00</text>
+<text x="90" y="94" font-size="19" font-weight="400">Getting Started</text>
+<circle cx="38" cy="122" r="10" fill="#15803d"/>
+<path d="M33 122 l4 4 7 -8" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="128" font-size="17" fill="#131313">01</text>
+<text x="90" y="128" font-size="19" font-weight="400">Application Anatomy</text>
+<circle cx="38" cy="156" r="10" fill="#15803d"/>
+<path d="M33 156 l4 4 7 -8" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="162" font-size="17" fill="#131313">02</text>
+<text x="90" y="162" font-size="19" font-weight="400">Controls and Widgets</text>
+<circle cx="38" cy="190" r="10" fill="#15803d"/>
+<path d="M33 190 l4 4 7 -8" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="196" font-size="17" fill="#131313">03</text>
+<text x="90" y="196" font-size="19" font-weight="400">Layouts and Containers</text>
+<rect x="24" y="207" width="466" height="32" rx="6" fill="#637fa3"/>
+<circle cx="38" cy="224" r="9" fill="none" stroke="#1d324b" stroke-width="2"/>
+<circle cx="38" cy="224" r="4" fill="#1d324b"/>
+<text x="56" y="230" font-size="17" fill="#131313">04</text>
+<text x="90" y="230" font-size="19" font-weight="600">Events and Callbacks</text>
+<circle cx="38" cy="258" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="56" y="264" font-size="17" fill="#131313">05</text>
+<text x="90" y="264" font-size="19" font-weight="400">Application State</text>
+<circle cx="38" cy="292" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="56" y="298" font-size="17" fill="#131313">06</text>
+<text x="90" y="298" font-size="19" font-weight="400">Forms and Validation</text>
+<circle cx="38" cy="326" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="56" y="332" font-size="17" fill="#131313">07</text>
+<text x="90" y="332" font-size="19" font-weight="400">Styling and Themes</text>
+<circle cx="38" cy="360" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="56" y="366" font-size="17" fill="#131313">08</text>
+<text x="90" y="366" font-size="19" font-weight="400">Responsive Design</text>
+<circle cx="38" cy="394" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="56" y="400" font-size="17" fill="#131313">09</text>
+<text x="90" y="400" font-size="19" font-weight="400">Navigation and Routing</text>
+<circle cx="524" cy="88" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="542" y="94" font-size="17" fill="#131313">10</text>
+<text x="576" y="94" font-size="19" font-weight="400">Dynamic Content</text>
+<circle cx="524" cy="122" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="542" y="128" font-size="17" fill="#131313">11</text>
+<text x="576" y="128" font-size="19" font-weight="400">Dialogs</text>
+<circle cx="524" cy="156" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="542" y="162" font-size="17" fill="#131313">12</text>
+<text x="576" y="162" font-size="19" font-weight="400">Networking</text>
+<circle cx="524" cy="190" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="542" y="196" font-size="17" fill="#131313">13</text>
+<text x="576" y="196" font-size="19" font-weight="400">Asynchronous Programming</text>
+<circle cx="524" cy="224" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="542" y="230" font-size="17" fill="#131313">14</text>
+<text x="576" y="230" font-size="19" font-weight="400">Persistence</text>
+<circle cx="524" cy="258" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="542" y="264" font-size="17" fill="#131313">15</text>
+<text x="576" y="264" font-size="19" font-weight="400">Application Architecture</text>
+<circle cx="524" cy="292" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="542" y="298" font-size="17" fill="#131313">16</text>
+<text x="576" y="298" font-size="19" font-weight="400">Device APIs</text>
+<circle cx="524" cy="326" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="542" y="332" font-size="17" fill="#131313">17</text>
+<text x="576" y="332" font-size="19" font-weight="400">Real-time Communication</text>
+<circle cx="524" cy="360" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="542" y="366" font-size="17" fill="#131313">18</text>
+<text x="576" y="366" font-size="19" font-weight="400">Testing</text>
+<circle cx="524" cy="394" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="542" y="400" font-size="17" fill="#131313">19</text>
+<text x="576" y="400" font-size="19" font-weight="400">Deployment</text>
+<circle cx="38" cy="438" r="9" fill="none" stroke="#c9ced6" stroke-width="2"/>
+<text x="56" y="444" font-size="17" fill="#131313">20</text>
+<text x="90" y="444" font-size="19" font-weight="400">Capstone</text>
+<text x="24" y="486" font-size="17" font-weight="600" fill="#f7fbff">Current lesson: 04 — Events and Callbacks</text></g></svg>

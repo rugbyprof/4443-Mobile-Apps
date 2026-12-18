@@ -1,0 +1,11 @@
+# Flet framework + CLI + desktop and web clients.
+# Pinned to the 1.x line used throughout this course.
+flet[all]>=1.1,<2
+
+# Module 18: the test runner, async tests, and coverage.
+pytest>=8
+pytest-asyncio>=1.0
+coverage>=7.4
+
+# The inventory app's supplier client (and its tests' MockTransport).
+httpx>=0.27

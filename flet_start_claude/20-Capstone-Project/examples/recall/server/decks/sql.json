@@ -1,0 +1,51 @@
+{
+  "id": "sql",
+  "name": "SQL basics",
+  "description": "Queries, joins and keeping data correct",
+  "cards": [
+    {
+      "front": "Which clause filters rows before grouping?",
+      "back": "WHERE"
+    },
+    {
+      "front": "Which clause filters groups after GROUP BY?",
+      "back": "HAVING"
+    },
+    {
+      "front": "What does an INNER JOIN return?",
+      "back": "Only the rows that have a match in both tables"
+    },
+    {
+      "front": "What does a LEFT JOIN add to an inner join?",
+      "back": "Rows of the left table with no match, with NULLs for the right side"
+    },
+    {
+      "front": "What does a PRIMARY KEY guarantee?",
+      "back": "Each row has a value, and no two rows have the same one"
+    },
+    {
+      "front": "What is a FOREIGN KEY?",
+      "back": "A column whose values must exist as a key in another table"
+    },
+    {
+      "front": "Why use ? placeholders instead of building SQL with f-strings?",
+      "back": "So values can never be run as SQL (SQL injection), and quoting is always right"
+    },
+    {
+      "front": "What does a transaction guarantee?",
+      "back": "All of its changes happen, or none of them do"
+    },
+    {
+      "front": "How do you count the rows in a table called cards?",
+      "back": "SELECT COUNT(*) FROM cards;"
+    },
+    {
+      "front": "Does `WHERE due = NULL` find rows with no due date?",
+      "back": "No: use `WHERE due IS NULL`"
+    },
+    {
+      "front": "What does an index make faster, and what does it cost?",
+      "back": "Finding rows by that column; it costs space and slower writes"
+    }
+  ]
+}

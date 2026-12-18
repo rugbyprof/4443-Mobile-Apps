@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <!-- A map pin. Flet's icon rules: square, transparent background, filling the canvas. -->
+  <path fill="#00796B" d="M12 1.5c-4.4 0-8 3.4-8 7.8 0 5.6 6.9 12.4 7.3 12.8.4.4 1 .4 1.4 0 .4-.4 7.3-7.2 7.3-12.8 0-4.4-3.6-7.8-8-7.8z"/>
+  <circle fill="#FFFFFF" cx="12" cy="9.3" r="3.2"/>
+</svg>

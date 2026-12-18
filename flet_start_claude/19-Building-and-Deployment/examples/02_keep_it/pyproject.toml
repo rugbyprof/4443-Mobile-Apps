@@ -1,0 +1,14 @@
+[project]
+name = "keep-it"
+version = "1.0.0"
+description = "One note, kept three ways: which survive a restart?"
+requires-python = ">=3.10"
+dependencies = ["flet==1.1.4"]
+
+[tool.flet]
+org = "edu.example"
+product = "Keep it"
+build_number = 1
+
+[tool.flet.app]
+path = "src"

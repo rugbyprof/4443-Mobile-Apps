@@ -1,0 +1,42 @@
+# Recall: flashcards with spaced repetition. The Module 20 capstone reference.
+#
+#   flet run src/main.py                     try it
+#   python -m pytest                         test it (tests/ is not packaged)
+#   python server/library_server.py          the deck library, for the Library screen
+#   flet build apk                           build it (Module 19)
+
+[project]
+name = "recall"
+version = "1.1.0"                   # CHANGELOG.md says what each version changed
+description = "Flashcards that come back just before you'd forget them."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.4",
+    "httpx>=0.27",                  # the library client; pure Python, so it builds for every platform
+]
+
+[tool.flet]
+org = "edu.example"                 # bundle id: edu.example.recall
+product = "Recall"
+company = "Example School"
+copyright = "Copyright © 2026 Example School"
+build_number = 2                    # 1 was 1.0.0
+
+[tool.flet.app]
+path = "src"
+
+[tool.flet.splash]
+color = "#EDE7F6"
+dark_color = "#1D1B2B"
+
+# The course's library server is plain http:// on your computer (10.0.2.2 from
+# the Android emulator). Android blocks plain http in built apps (Module 19, 1.8),
+# so this TEST build allows it. A real library would be https://: remove this.
+[tool.flet.android.manifest_application]
+usesCleartextTraffic = "true"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

@@ -1,0 +1,11 @@
+# Flet framework + CLI + desktop and web clients.
+# Pinned to the 1.x line used throughout this course.
+flet[all]>=1.1,<2
+
+# Module 16: device extensions. Their native code is already inside the
+# Flet desktop/web clients and the Flet phone app, so installing the Python
+# package is all `flet run` needs. Keep them on the same version as flet.
+flet-geolocator>=1.1,<2
+flet-camera>=1.1,<2
+flet-notifications>=1.1,<2
+flet-permission-handler>=1.1,<2

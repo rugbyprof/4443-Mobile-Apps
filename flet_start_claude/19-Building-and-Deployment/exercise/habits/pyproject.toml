@@ -1,0 +1,24 @@
+# pyproject.toml for the habit tracker. TODO B1: finish it.
+#
+#   python exercise/release_check.py exercise/habits      tells you what's still missing
+#
+# Example 01's and the practical's (examples/04_inventory_app) pyproject.toml
+# show every key you need.
+
+[project]
+name = "habits"
+# TODO B1: version: major.minor.patch. A first release is 1.0.0.
+# TODO B1: description: one sentence about the app
+requires-python = ">=3.10"
+dependencies = [
+    # TODO B1: Flet, pinned to exactly the version the course uses
+]
+
+[tool.flet]
+# TODO B1: org: a reverse domain you control or your school's, plus you: edu.<school>.<you>
+# TODO B1: product: the name under the icon
+# TODO B1: build_number: a whole number
+
+# TODO B1: tell flet build that main.py and assets/ are in src/  ([tool.flet.app])
+
+# TODO B2: splash colours ([tool.flet.splash] color and dark_color)

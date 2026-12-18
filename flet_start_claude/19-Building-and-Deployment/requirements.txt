@@ -1,0 +1,16 @@
+# Flet framework + CLI + desktop and web clients.
+# Pinned to the 1.x line used throughout this course.
+flet[all]>=1.1,<2
+
+# Module 19: tools/make_icon.py draws icons with Pillow (flet-cli already brings it).
+pillow>=10.1
+
+# exercise/release_check.py reads pyproject.toml: tomllib is built in from Python 3.11.
+tomli>=2; python_version < "3.11"
+
+# The practical's tests (examples/04_inventory_app/tests), as in Module 18.
+pytest>=8
+pytest-asyncio>=1.0
+
+# NOT pip packages: the first `flet build apk` downloads Flutter, a JDK and the
+# Android SDK into your home folder (about 13 GB). See README section 1.6.

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+client/
+build/
+data/
+backups/
+*.sqlite3
+*.jks
+*.keystore

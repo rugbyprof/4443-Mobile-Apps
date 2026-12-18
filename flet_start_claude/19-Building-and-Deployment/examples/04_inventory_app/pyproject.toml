@@ -1,0 +1,44 @@
+# The inventory manager (Modules 15 and 18), packaged as a standalone app.
+#
+#   flet run src/main.py              try it on the computer
+#   python -m pytest                  test it (tests/ is NOT packaged: only src/ is)
+#   flet build apk                    build it: build/apk/inventory.apk
+#   adb install -r build/apk/inventory.apk
+
+[project]
+name = "inventory"
+version = "1.0.0"
+description = "Stock for a school workshop: receive, issue, count, and see what's low."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.4",          # the app needs nothing else: sqlite3 comes with Python
+]
+
+[tool.flet]
+org = "edu.example"                 # bundle id: edu.example.inventory
+product = "Inventory"               # the name under the icon
+company = "Example School"          # Windows and macOS show these
+copyright = "Copyright © 2026 Example School"
+build_number = 1                    # +1 for every build you hand to anyone
+
+[tool.flet.app]
+path = "src"
+
+[tool.flet.splash]
+color = "#ECEFF1"                   # behind splash.png while Python starts
+dark_color = "#263238"
+
+[tool.flet.android]
+split_per_abi = false               # true: one smaller APK per CPU type (see README 1.6)
+
+# Release signing (README 1.7). Passwords never go in this file:
+#   FLET_ANDROID_SIGNING_KEY_STORE_PASSWORD and FLET_ANDROID_SIGNING_KEY_PASSWORD
+# [tool.flet.android.signing]
+# key_store = "../keys/inventory-upload.jks"
+# key_alias = "upload"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

@@ -1,0 +1,14 @@
+[project]
+name = "release-ready"
+version = "1.2.0"
+description = "A log file, an About sheet, and what happens after a crash."
+requires-python = ">=3.10"
+dependencies = ["flet==1.1.4"]
+
+[tool.flet]
+org = "edu.example"
+product = "Release ready"
+build_number = 7
+
+[tool.flet.app]
+path = "src"

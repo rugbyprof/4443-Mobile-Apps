@@ -1,0 +1,7 @@
+flet[all]
+httpx
+fastapi
+uvicorn
+pytest
+
+websockets>=14

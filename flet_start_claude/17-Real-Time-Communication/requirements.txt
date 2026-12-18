@@ -1,0 +1,11 @@
+# Flet framework + CLI + desktop and web clients.
+# Pinned to the 1.x line used throughout this course.
+flet[all]>=1.1,<2
+
+# Module 17: the live server (FastAPI + uvicorn), and a WebSocket client for
+# the apps and the terminal. uvicorn uses the websockets package to serve
+# WebSockets too, so install it even if you only run the server.
+fastapi>=0.110
+uvicorn>=0.29
+websockets>=14
+httpx>=0.27

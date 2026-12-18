@@ -1,0 +1,8 @@
+# Flet framework + CLI + desktop and web clients.
+# Pinned to the 1.x line used throughout this course.
+flet[all]>=1.1,<2
+
+# Module 12 and 13: an HTTP client for the apps, and the server they talk to.
+httpx>=0.27
+fastapi>=0.110
+uvicorn>=0.29

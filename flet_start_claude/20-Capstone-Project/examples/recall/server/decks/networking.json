@@ -1,0 +1,51 @@
+{
+  "id": "networking",
+  "name": "Networking",
+  "description": "HTTP, ports and what an app on a phone can reach",
+  "cards": [
+    {
+      "front": "Default port for HTTPS?",
+      "back": "443"
+    },
+    {
+      "front": "Default port for HTTP?",
+      "back": "80"
+    },
+    {
+      "front": "What does an HTTP 404 mean?",
+      "back": "Not found: the server has nothing at that address"
+    },
+    {
+      "front": "What does an HTTP 503 mean, and is it worth retrying?",
+      "back": "Service unavailable: the server is busy or down; yes, after a wait"
+    },
+    {
+      "front": "Is it worth retrying a 400 Bad Request?",
+      "back": "No: the request itself is wrong, so it will fail again"
+    },
+    {
+      "front": "Which HTTP method should only read, never change data?",
+      "back": "GET"
+    },
+    {
+      "front": "What does 127.0.0.1 mean on a phone?",
+      "back": "The phone itself, not your computer"
+    },
+    {
+      "front": "How does the Android emulator reach your computer?",
+      "back": "At 10.0.2.2"
+    },
+    {
+      "front": "What does DNS do?",
+      "back": "Turns a name like example.edu into an IP address"
+    },
+    {
+      "front": "What is the difference between TCP and UDP?",
+      "back": "TCP delivers everything, in order, or reports an error; UDP sends packets with no guarantees"
+    },
+    {
+      "front": "What does a WebSocket add to HTTP?",
+      "back": "A connection that stays open, so the server can send messages whenever it likes"
+    }
+  ]
+}

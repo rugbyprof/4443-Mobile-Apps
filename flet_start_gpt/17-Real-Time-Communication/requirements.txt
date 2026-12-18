@@ -1,0 +1,5 @@
+flet[all]
+fastapi
+uvicorn[standard]
+websockets>=14
+httpx

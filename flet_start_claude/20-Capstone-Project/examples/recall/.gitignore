@@ -1,0 +1,18 @@
+# Never commit: build output, local data, signing keys
+.venv/
+__pycache__/
+.flet/
+build/
+.env
+.DS_Store
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.coverage
+htmlcov/
+.pytest_cache/
+dist/
+*.jks
+*.keystore
+keystore.properties

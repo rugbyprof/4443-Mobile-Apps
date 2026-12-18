@@ -1,0 +1,5 @@
+# Flet framework + CLI + desktop and web clients.
+# Pinned to the 1.x line used throughout this course.
+flet[all]>=1.1,<2
+
+# Module 14 needs nothing else: sqlite3 and json come with Python.

@@ -1,0 +1,55 @@
+{
+  "id": "big-o",
+  "name": "Big-O",
+  "description": "How running time and memory grow with the input",
+  "cards": [
+    {
+      "front": "Time complexity of binary search on a sorted array?",
+      "back": "O(log n)"
+    },
+    {
+      "front": "Time complexity of looking up a key in a Python dict, on average?",
+      "back": "O(1)"
+    },
+    {
+      "front": "Time complexity of checking `x in some_list`?",
+      "back": "O(n): it may look at every element"
+    },
+    {
+      "front": "Best comparison-based sorting time, in the worst case?",
+      "back": "O(n log n), e.g. merge sort"
+    },
+    {
+      "front": "Worst case of quicksort, and when does it happen?",
+      "back": "O(n²), when the pivots keep splitting very unevenly (e.g. a sorted list with the first element as pivot)"
+    },
+    {
+      "front": "Time of two nested loops, each over all n elements?",
+      "back": "O(n²)"
+    },
+    {
+      "front": "What does O(1) extra space mean for an algorithm?",
+      "back": "It needs the same small amount of extra memory however big the input is"
+    },
+    {
+      "front": "Simplify O(3n² + 5n + 100).",
+      "back": "O(n²): drop constants and lower-order terms"
+    },
+    {
+      "front": "Time to append to the end of a Python list, amortised?",
+      "back": "O(1)"
+    },
+    {
+      "front": "Time to insert at the front of a Python list?",
+      "back": "O(n): every element moves one place"
+    },
+    {
+      "front": "Recursive Fibonacci without memoisation grows how fast?",
+      "back": "Exponentially, about O(2ⁿ)"
+    },
+    {
+      "front": "Which grows faster: n log n or n²?",
+      "back": "n²"
+    }
+  ]
+}

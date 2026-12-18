@@ -1,0 +1,7 @@
+flet[all]
+fastapi
+uvicorn
+httpx
+pytest
+pytest-asyncio
+pytest-cov

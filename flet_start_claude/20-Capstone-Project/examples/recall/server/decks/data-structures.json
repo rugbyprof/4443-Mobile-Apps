@@ -1,0 +1,51 @@
+{
+  "id": "data-structures",
+  "name": "Data structures",
+  "description": "Stacks, queues, trees and friends",
+  "cards": [
+    {
+      "front": "A stack removes which element first?",
+      "back": "The last one added (LIFO)"
+    },
+    {
+      "front": "A queue removes which element first?",
+      "back": "The first one added (FIFO)"
+    },
+    {
+      "front": "Which Python type makes a fast queue?",
+      "back": "collections.deque: O(1) at both ends"
+    },
+    {
+      "front": "What does a hash table need from its keys?",
+      "back": "A hash, and equality: equal keys must have equal hashes"
+    },
+    {
+      "front": "In a binary search tree, where are smaller keys?",
+      "back": "In the left subtree"
+    },
+    {
+      "front": "Height of a balanced binary tree with n nodes?",
+      "back": "About log₂ n"
+    },
+    {
+      "front": "What is a heap good for?",
+      "back": "Getting the smallest (or largest) element quickly: a priority queue"
+    },
+    {
+      "front": "Python module for a binary min-heap?",
+      "back": "heapq"
+    },
+    {
+      "front": "Graph: what is the difference between BFS and DFS?",
+      "back": "BFS explores level by level with a queue; DFS goes deep first with a stack (or recursion)"
+    },
+    {
+      "front": "Which search finds the shortest path in an unweighted graph?",
+      "back": "Breadth-first search"
+    },
+    {
+      "front": "Adjacency list or matrix for a sparse graph?",
+      "back": "An adjacency list: memory grows with the edges, not n²"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# Your capstone project. Fill in every TODO before your first build (Module 19).
+#
+#   flet run src/main.py                  run it
+#   python -m pytest                      test it
+#   python ../capstone_check.py .         how far along are you? (from exercise/starter/)
+
+[project]
+name = "notes"                      # TODO: your app's name: lowercase, words joined by -
+version = "0.1.0"                   # 0.x while you build it; 1.0.0 is the version you submit
+description = "TODO: one sentence: who it's for and what it does"
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.4",
+    # TODO: every package src/ imports (httpx, flet-geolocator...), and nothing else
+]
+
+[tool.flet]
+org = "edu.example"                 # TODO: edu.<school>.<you>: your bundle id is org + "." + name
+product = "Notes"                   # TODO: the name under the icon
+company = "TODO: your name or team"
+copyright = "Copyright © 2026 TODO"
+build_number = 1                    # +1 for every build you give to anyone
+
+[tool.flet.app]
+path = "src"
+
+# TODO: [tool.flet.splash] color and dark_color, once you have an icon (src/assets/icon.png)
+# TODO: [tool.flet] permissions = [...], if your app uses location, the camera...
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

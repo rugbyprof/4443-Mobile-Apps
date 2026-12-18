@@ -1,0 +1,13 @@
+[project]
+name = "lab-monitor"
+version = "1.0.0"
+description = "Teaching inventory client"
+requires-python = ">=3.12"
+dependencies = ["flet", "httpx", "websockets>=14"]
+
+[tool.flet]
+org = "edu.example"
+product = "Lab Monitor"
+
+[tool.flet.app]
+path = "client"

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.flet/
+build/
+.env
+.DS_Store
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
