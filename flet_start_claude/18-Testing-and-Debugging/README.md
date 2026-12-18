@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M18
 name: M18
 title: Testing and Debugging
 description: Why automated tests find what hand testing misses; what to test at each layer; pytest (assert, reading failures, -k/-x/-v), parametrize and boundaries, fixtures and conftest, tmp_path and monkeypatch, contract tests; fakes for the clock, storage and the network (httpx MockTransport); async tests; screen tests that tap and type with no window; Flet's own flet test; reading tracebacks, logging, breakpoint() and the VS Code debugger; known bugs with xfail(strict); coverage, and testing the tests with mutants; test the inventory manager and a gym booking app.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 4
+  day: 26
+  year: 2027
+  hour: 23
 ```
 
 </details>

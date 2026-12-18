@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M02
 name: M02
 title: Controls and Widgets
 description: Tour the controls you'll use most (text, images, buttons, inputs, toggles, choices, sliders and progress) and build an interactive control gallery.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 2
+  day: 1
+  year: 2027
+  hour: 23
 ```
 
 </details>

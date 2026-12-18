@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M08
 name: M08
 title: Responsive Design
 description: Logical pixels and size classes, ResponsiveRow and its screen-width trap, adaptive navigation (bar, rail, extended rail), list/detail layouts, components that measure themselves, readable widths, orientation and safe areas; build a dashboard that works on a phone and a tablet.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 2
+  day: 24
+  year: 2027
+  hour: 23
 ```
 
 </details>

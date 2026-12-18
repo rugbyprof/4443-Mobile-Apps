@@ -9,10 +9,10 @@ title: Mobile Device Capabilities
 description: Where device code runs; what exists on which platform and checking before creating; the Flet extensions (geolocator, camera, notifications, permission handler); the permission lifecycle (ask, blocked, off, Settings and back); location fixes, accuracy, streams and the haversine formula; camera preview, photos and a file-picker Plan B; motion sensors, smoothing and redraw rates; system notifications, haptics, share, clipboard, wakelock; a device layer with a simulator; build a field journal.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 5
+  day: 3
+  year: 2027
+  hour: 23
 ```
 
 </details>

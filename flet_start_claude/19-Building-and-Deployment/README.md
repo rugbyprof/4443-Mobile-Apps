@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M19
 name: M19
 title: Building and Deployment
 description: From flet run to an app people install. Where the Python runs in each case (window, browser tab, Pyodide, a phone); the project layout and pyproject.toml; icons and splash screens; versions and build numbers; flet publish and flet build web, and what a browser can't keep; flet build apk and aab, adb, the emulator and logcat; signing keys and why updates need the same one; permissions; iOS and desktop builds; release hygiene (a log file, an About sheet, a can't-start screen); package the inventory manager as a standalone mobile app, and ship the habit tracker.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 4
+  day: 28
+  year: 2027
+  hour: 23
 ```
 
 </details>

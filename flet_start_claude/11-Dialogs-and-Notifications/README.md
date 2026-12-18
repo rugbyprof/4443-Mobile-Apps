@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M11
 name: M11
 title: Dialogs and Notifications
 description: Choosing the quietest message that works; alert dialogs, modal and not; dialogs as state with use_dialog; awaiting an answer with a Future; SnackBars with Undo, banners and badges; bottom sheets and menus; date and time pickers; progress dialogs that can be cancelled; in-app reminders and an inbox; build a task manager.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 3
+  day: 10
+  year: 2027
+  hour: 23
 ```
 
 </details>

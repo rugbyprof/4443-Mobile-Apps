@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M05
 name: M05
 title: Application State
 description: Decorators, declarative components and use_state; where state should live (local, lifted, context); derived state; observable model classes; build a shopping cart.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 2
+  day: 15
+  year: 2027
+  hour: 23
 ```
 
 </details>

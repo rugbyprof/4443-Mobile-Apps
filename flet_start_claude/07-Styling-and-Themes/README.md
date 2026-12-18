@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M07
 name: M07
 title: Styling and Themes
 description: Colour roles, seed colour schemes, light/dark/system modes, the type scale and fonts, shape and depth, control styles and component themes, design tokens, accessible colour; build a light/dark mode app that remembers its settings.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 2
+  day: 22
+  year: 2027
+  hour: 23
 ```
 
 </details>

@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M20
 name: M20
 title: Capstone Project
 description: Design, build, test and ship a complete mobile application of your own. Choosing a problem worth solving and a scope that fits four weeks; the ten core requirements and the extensions; a proposal, a design and a test plan before the code; a walking skeleton on a phone in week 2; building a layer at a time with tests; cutting scope without cutting quality; release, documents, screenshots and a five-minute demo. Recall, a spaced-repetition flashcard app, is the complete reference; a layered starter project and capstone_check.py get yours going.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 5
+  day: 3
+  year: 2027
+  hour: 23
 ```
 
 </details>

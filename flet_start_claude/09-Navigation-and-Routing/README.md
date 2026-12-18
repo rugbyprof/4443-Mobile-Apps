@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M09
 name: M09
 title: Navigation and Routing
 description: Routes, page.navigate and on_route_change; Flet's Router with route tables, layouts and outlets; path parameters and query strings; the view stack, deep links and the back button; tabs with their own stacks; sharing data between screens; login guards, modal routes and unsaved-changes checks; build a multi-screen application.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 3
+  day: 3
+  year: 2027
+  hour: 23
 ```
 
 </details>

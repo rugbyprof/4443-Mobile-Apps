@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M01
 name: M01
 title: Application Anatomy
 description: Take a Flet app apart, from entry point and Page to the control tree, building blocks and updates, then build a basic application.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 1
+  day: 27
+  year: 2027
+  hour: 23
 ```
 
 </details>

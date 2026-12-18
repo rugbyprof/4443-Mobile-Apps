@@ -9,10 +9,10 @@ title: Real-Time Communication
 description: Request and response vs real time (polling, streams, WebSockets); WebSockets with the websockets library and FastAPI; Flet PubSub between the sessions of one app, with topics; a server in charge, rooms, whole-state messages, version numbers and presence; connection status, reconnecting with back-off and jitter, catching up; request numbers and confirmations; optimistic updates and rollback; sending intent to avoid conflicts; build a multiplayer scoreboard.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 5
+  day: 3
+  year: 2027
+  hour: 23
 ```
 
 </details>

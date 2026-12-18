@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M12
 name: M12
 title: Networking and REST APIs
 description: Clients and servers; HTTP methods, status codes, headers and JSON; a FastAPI server to talk to; httpx and why a Flet app must await its requests; loading, error, empty and done states; search with debounce and a stale-answer guard; two kinds of failure, timeouts and retries; create, update and delete, waiting or optimistic; the server has the final say; reaching your laptop from a phone; build a FastAPI client.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 3
+  day: 29
+  year: 2027
+  hour: 23
 ```
 
 </details>

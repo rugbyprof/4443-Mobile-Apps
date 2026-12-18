@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M14
 name: M14
 title: Local Storage and SQLite
 description: Where an app's data should live; the app's data folder; JSON files that survive a crash; SQLite tables, types and constraints; CRUD with placeholders and why f-strings are dangerous; transactions; money, dates and booleans; reports with GROUP BY, JOIN and LIMIT/OFFSET; migrations with PRAGMA user_version; speed, threads and indexes; a store class; build an expense tracker.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 4
+  day: 7
+  year: 2027
+  hour: 23
 ```
 
 </details>

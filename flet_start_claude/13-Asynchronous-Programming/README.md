@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M13
 name: M13
 title: Asynchronous Programming
 description: Waiting versus working; the event loop, coroutines and tasks; running requests concurrently with gather; timeouts and cancellation; heavy work in steps or in a thread; async handlers and effects in Flet; polling with back-off that pauses when the app is hidden; streams with async for and a queue; race conditions and how to avoid them; custom hooks; build a live data dashboard.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 3
+  day: 31
+  year: 2027
+  hour: 23
 ```
 
 </details>

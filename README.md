@@ -9,14 +9,14 @@
 - __Days:__ **4443**: TR 11:00 a.m. - 12:20 p.m. 
 - __Days:__ **5373**: TR 16:00 a.m. - 17:20 p.m. 
 - __Location:__ BO 109
-- [__Semester:__](http://tinyurl.com/msucal2324) Tuesday January 16<sup>th</sup> - Friday May 3<sup>rd</sup>
+- [__Semester:__](http://tinyurl.com/msucal2324) Tuesday January 19<sup>th</sup> - Friday May 7<sup>th</sup>, 2027
 - [__Holidays:__](http://tinyurl.com/msucal2324)
-  - __Spring Break__ Monday March 11<sup>th</sup> - Friday March 15<sup>th</sup>
-  - __Easter__ Monday March 27<sup>th</sup> - Friday March 29<sup>th</sup>
-- [__Last Day for “W”:__](http://tinyurl.com/msucal2324)  Monday March 25<sup>th</sup>
-- [__Last Day of Class:__](http://tinyurl.com/msucal2324) Friday May 3<sup>rd</sup>
-- [__4443 Final Exam:__](http://tinyurl.com/msufinals24) Tuesday, May 7<sup>th</sup> @ 1:00pm – 3:00pm (same room)
-- [__5373 Final Exam:__](http://tinyurl.com/msufinals24) Tuesday, May 7<sup>th</sup> @ 5:45pm – 7:45pm (same room)
+  - __Spring Break__ Monday March 15<sup>th</sup> - Friday March 19<sup>th</sup>
+- [__Last Day for “W”:__](http://tinyurl.com/msucal2324) TBA
+- [__Last Day of Class:__](http://tinyurl.com/msucal2324) Friday May 7<sup>th</sup>
+- [__4443 Final Exam:__](http://tinyurl.com/msufinals24) TBA
+- [__5373 Final Exam:__](http://tinyurl.com/msufinals24) TBA
+- [__Schedule:__](SCHEDULE.md) Week-by-week topics and due dates for Modules 00–20
 
 ## Office Hours
 

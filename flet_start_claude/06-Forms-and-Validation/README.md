@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M06
 name: M06
 title: Forms and Validation
 description: Controlled inputs, the validation pipeline, when to show errors, choices and dates, cross-field rules, the submit flow, a reusable form model; build a registration form.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 2
+  day: 17
+  year: 2027
+  hour: 23
 ```
 
 </details>

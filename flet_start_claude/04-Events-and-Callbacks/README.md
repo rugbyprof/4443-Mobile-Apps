@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M04
 name: M04
 title: Events and Callbacks
 description: Respond to clicks, input, gestures, keys and app events; pass data to handlers; keep handlers fast; build a counter and a dice roller.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 2
+  day: 8
+  year: 2027
+  hour: 23
 ```
 
 </details>

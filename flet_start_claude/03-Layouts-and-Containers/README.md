@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M03
 name: M03
 title: Layouts and Containers
 description: Arrange controls with rows, columns, containers, stacks, cards, lists and grids, share space with expand, and build a profile screen.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 2
+  day: 3
+  year: 2027
+  hour: 23
 ```
 
 </details>

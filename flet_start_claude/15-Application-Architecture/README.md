@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M15
 name: M15
 title: Application Architecture
 description: Why one-file apps get hard to change; layers (domain, data, service, presentation) and the dependency rule; models that hold the rules; repositories as contracts (typing.Protocol) with contract tests; a service layer for what the app can do; a view model with commands and outcomes; dependency injection, the composition root and settings from the environment; translating errors between layers; checking every layer without a screen; refactor an inventory manager.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 4
+  day: 14
+  year: 2027
+  hour: 23
 ```
 
 </details>

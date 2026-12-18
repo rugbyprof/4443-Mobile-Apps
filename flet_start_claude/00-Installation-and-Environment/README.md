@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M00
 name: M00
 title: Installation and Environment
 description: Install Flet, run Python apps on desktop, web and a phone, and build "Hello Mobile".
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 1
+  day: 25
+  year: 2027
+  hour: 23
 ```
 
 </details>

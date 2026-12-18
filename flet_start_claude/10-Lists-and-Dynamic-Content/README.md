@@ -2,17 +2,17 @@
 <summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
 
 ```yaml
-is_due: false
+is_due: true
 id: M10
 name: M10
 title: Lists and Dynamic Content
 description: Lists built from data; ListView, Column and GridView; empty states; keys and why lists need them; adding, editing and deleting with immutable updates and Undo; search, sort and group; jumping to a section; swipe to dismiss and drag to reorder; grids and loading more as you scroll; build a contact manager.
 category: Modules
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 3
+  day: 8
+  year: 2027
+  hour: 23
 ```
 
 </details>
