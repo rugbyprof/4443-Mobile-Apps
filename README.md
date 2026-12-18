@@ -1,26 +1,21 @@
-# 4443 - 5373 - Mobile Apps
-
-### Roster
-<a href="https://docs.google.com/spreadsheets/d/1Ho6uAP-2KbAX4f_sv9KdA5Eszz7feF5p0I5YRFrXcfQ/edit?usp=sharing"><img src="https://images2.imgbox.com/38/ed/t8796trL_o.png" alt="image host" width="20"/> &nbsp;&nbsp; 4443 - Class Roster</a> 
-
-<a href="https://docs.google.com/spreadsheets/d/1zWZb8OeQ5sQt3oHz_x_Cvm-HS9WrMOl2jKY8DjignGA/edit?usp=sharing"><img src="https://images2.imgbox.com/38/ed/t8796trL_o.png" alt="image host" width="20"/> &nbsp;&nbsp; 5373 - Class Roster</a> 
+# 4443 - Mobile Apps
 
 ### General Course Info
-- __Days:__ **4443**: TR 11:00 a.m. - 12:20 p.m. 
-- __Days:__ **5373**: TR 16:00 a.m. - 17:20 p.m. 
-- __Location:__ BO 109
-- [__Semester:__](http://tinyurl.com/msucal2324) Tuesday January 19<sup>th</sup> - Friday May 7<sup>th</sup>, 2027
-- [__Holidays:__](http://tinyurl.com/msucal2324)
+- __Days:__ TR 11:00 a.m. - 12:20 p.m. 
+- [__Location:__](https://msutexas.edu/about/_assets/files/maps/campus-map-legend.pdf) BO 103
+- [__Semester:__](https://msutexas.edu/registrar/schedule/spring/index.php) Tuesday January 19<sup>th</sup> - Friday May 7<sup>th</sup>, 2027
+- [__Holidays:__](https://msutexas.edu/registrar/calendars) 
   - __Spring Break__ Monday March 15<sup>th</sup> - Friday March 19<sup>th</sup>
-- [__Last Day for “W”:__](http://tinyurl.com/msucal2324) TBA
-- [__Last Day of Class:__](http://tinyurl.com/msucal2324) Friday May 7<sup>th</sup>
-- [__4443 Final Exam:__](http://tinyurl.com/msufinals24) TBA
-- [__5373 Final Exam:__](http://tinyurl.com/msufinals24) TBA
+- [__Last Day for “W”:__](https://msutexas.edu/registrar/calendars) Wednesday March 3<sup>rd</sup>
+- [__Last Day of Class:__](https://msutexas.edu/registrar/calendars) Friday May 7<sup>th</sup>
+- [__Final Exam:__](https://msutexas.edu/registrar/schedule/finalexamschedule.php) Tuesday May 11<sup>th</sup> 1:00 p.m. - 3:00 p.m.
 - [__Schedule:__](SCHEDULE.md) Week-by-week topics and due dates for Modules 00–20
 
 ## Office Hours
 
-<a href="https://images2.imgbox.com/fe/95/NM7MD8WY_o.png" target="_blank"><img src="https://images2.imgbox.com/fe/95/NM7MD8WY_o.png" alt="image host" width="400"/></a>
+<p align="center">
+<a href="Griffin_Office_Spring_2027.svg" target="_blank"><img src="Griffin_Office_Spring_2027.svg" alt="image host" width="600"/></a>
+</p>
 
 
 <!-- ## General Topics List
